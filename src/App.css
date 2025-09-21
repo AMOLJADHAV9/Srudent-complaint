@@ -218,6 +218,11 @@ body {
   border-radius: 2px;
 }
 
+/* Footer styles */
+.footer {
+  margin-top: auto;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
   .btn {
